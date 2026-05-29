@@ -1,0 +1,25 @@
+{
+  "name": "authapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "node ."
+  },
+  "keywords": [],
+  "author": "77wht",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/swagger": "^9.7.0",
+    "@scalar/fastify-api-reference": "^1.57.5",
+    "@types/node": "^25.9.1",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.8.5",
+    "fastify-type-provider-zod": "^6.1.0",
+    "mongoose": "^9.6.3",
+    "zod": "^4.4.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+  "_version": "26.0.0",
+
+  "compilerOptions": {
+    "lib": ["ESNext", "ESNext.Collection"],
+    "module": "nodenext",
+    "target": "ESNext",
+    "types": ["node"],
+
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "resolveJsonModule": true
+  }
+}
